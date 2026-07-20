@@ -34,7 +34,7 @@ public class Dashboard extends JFrame implements ActionListener {
 
         setVisible(true);
     }
-
+// action when performed 
     public void actionPerformed(ActionEvent e) {
 
         if(e.getSource() == addButton) {
